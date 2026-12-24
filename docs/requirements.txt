@@ -1,6 +1,6 @@
 # Latest versions at time of writing.
 mkdocs==1.2.3            # Main documentation generator.
-mkdocs-material==7.3.6   # Theme
+mkdocs-material==9.7.7   # Theme
 pymdown-extensions==9.1  # Markdown extensions e.g. to handle LaTeX.
 mkdocstrings==0.17.0     # Autogenerate documentation from docstrings.
 mknotebooks==0.7.1       # Turn Jupyter Lab notebooks into webpages.
